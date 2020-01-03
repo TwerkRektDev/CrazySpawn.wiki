@@ -1,4 +1,4 @@
-Make sure you use the tab corresponding to your server's Minecraft version.
+**Make sure you use the tab corresponding to your server's Minecraft version.**
 
 AMBIENT_CAVE
 AMBIENT_UNDERWATER_ENTER
